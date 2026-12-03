@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<!-- data-bs-theme="dark": activa el tema oscuro de Bootstrap. -->
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RACAVI Comunicaciones: producción audiovisual, transmisiones en vivo, televisión, organización y logística integral de eventos, conciertos y festivales en Montería, Colombia.">
+  <meta name="theme-color" content="#0A0A0C">
+  <title>Servicios | RACAVI Comunicaciones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5.3.6 local: contiene la cuadrícula, utilidades y componentes.
+       Se carga primero para que style.css pueda personalizar su apariencia. -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <!-- Estilos de RACAVI: se cargan después de Bootstrap -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= BARRA DE NAVEGACIÓN SUPERIOR ================= -->
+  <header class="barra-navegacion">
+    <!-- Bootstrap: d-flex: activa Flexbox para organizar los elementos hijos.
+         align-items-center: centra los hijos en el eje transversal.
+         justify-content-between: separa los hijos dejando espacio entre ellos. -->
+    <div class="contenedor contenido-navegacion d-flex align-items-center justify-content-between">
+      <a href="./index.html" class="marca">
+        <!-- FOTO 1: LOGO -->
+        <img src="img/logo1.jpeg" alt="Logo RACAVI Comunicaciones" class="logo-marca">
+      </a>
+
+      <!-- Bootstrap: nav: aplica la estructura de navegación de Bootstrap.
+           nav-pills: da estilo de pestañas redondeadas a la navegación.
+           flex-nowrap: impide que los elementos flex salten de línea. -->
+      <nav class="enlaces-menu nav nav-pills flex-nowrap" aria-label="Menú principal">
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./index.html">Inicio</a>
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./nosotros.html">Nosotros</a>
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./mision-vision.html">Misión y visión</a>
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./fundador.html">Fundador</a>
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./servicios.html" aria-current="page">Servicios</a>
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./portafolio.html">Portafolio</a>
+      </nav>
+
+      <!-- Menú móvil nativo: no requiere JavaScript -->
+      <details class="menu-movil">
+        <summary><span>Menú</span><span class="icono-menu" aria-hidden="true"></span></summary>
+        <nav class="enlaces-menu-movil" aria-label="Menú móvil">
+          <a href="./index.html">Inicio</a>
+          <a href="./nosotros.html">Nosotros</a>
+          <a href="./mision-vision.html">Misión y visión</a>
+          <a href="./fundador.html">Fundador</a>
+          <a href="./servicios.html" aria-current="page">Servicios</a>
+          <a href="./portafolio.html">Portafolio</a>
+        </nav>
+      </details>
+
+      <!-- Bootstrap: btn: aplica la base visual de un botón; el CSS de RACAVI define sus colores. -->
+      <a href="./contacto.html" class="boton btn boton-dorado boton-pequeno" aria-label="Cotizar proyecto"><span class="texto-cotizar">Cotizar</span><span class="texto-cotizar-extra"> proyecto</span></a>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <!-- Ruta de navegación: componente breadcrumb de Bootstrap -->
+    <div class="ruta-pagina">
+      <nav class="contenedor" aria-label="Ruta de navegación">
+        <!-- Bootstrap: breadcrumb: crea una ruta de navegación con separadores.
+             mb-0: elimina el margen inferior.
+             py-3: aplica 1 rem de relleno arriba y abajo. -->
+        <ol class="breadcrumb mb-0 py-3">
+          <!-- Bootstrap: breadcrumb-item: representa un nivel de la ruta de navegación. -->
+          <li class="breadcrumb-item"><a href="./index.html">Inicio</a></li>
+          <!-- Bootstrap: breadcrumb-item: representa un nivel de la ruta de navegación.
+               active: identifica el elemento actual (junto con aria-current). -->
+          <li class="breadcrumb-item active" aria-current="page">Servicios</li>
+        </ol>
+      </nav>
+    </div>
+    <!-- ================= SECCIÓN 5: SERVICIOS ================= -->
+    <section id="servicios" class="seccion fondo-imagen">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <span class="etiqueta-dorada">Nuestros Servicios</span>
+          <h1>Soluciones integrales para cada proyecto</h1>
+        </div>
+
+        <!-- Bootstrap: row: crea una fila flex del sistema de 12 columnas de Bootstrap.
+             row-cols-1: define una columna por fila de forma predeterminada.
+             row-cols-sm-2: desde 576 px, define dos columnas por fila.
+             row-cols-lg-3: desde 992 px, define tres columnas por fila.
+             row-cols-xl-4: desde 1200 px, define cuatro columnas por fila.
+             g-4: define una separación horizontal y vertical de 1.5 rem. -->
+        <div class="cuadricula-servicios row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 g-4">
+          <!-- Bootstrap: col: crea una columna; su ancho depende de la fila y del contenido. -->
+          <div class="col">
+            <!-- Bootstrap: card: crea la estructura visual de una tarjeta.
+                 h-100: establece la altura al 100% del contenedor. -->
+            <article class="tarjeta-servicio card h-100 tarjeta-servicio-ampliada">
+              <!-- Bootstrap: card-body: define el cuerpo y espacio interior de la tarjeta.
+                   d-flex: activa Flexbox para organizar los elementos hijos.
+                   flex-column: ordena los elementos flex en una columna.
+                   align-items-start: alinea los hijos al inicio del eje transversal. -->
+              <div class="card-body d-flex flex-column align-items-start">
+                <div class="icono-servicio icono-servicio-dorado" aria-hidden="true">&#127909;</div>
+                <!-- Bootstrap: card-title: aplica el estilo de título de tarjeta. -->
+                <h3 class="card-title">Producción Audiovisual</h3>
+                <!-- Bootstrap: card-text: aplica el estilo de texto de tarjeta. -->
+                <p class="card-text">Videos institucionales, comerciales, documentales y cobertura multicámara para proyectos culturales, corporativos y de entretenimiento.</p>
+              </div>
+              <!-- Bootstrap: card-footer: define el área inferior de una tarjeta. -->
+              <div class="card-footer">
+                <!-- Bootstrap: btn: aplica la base visual de un botón; el CSS de RACAVI define sus colores.
+                     w-100: establece el ancho al 100% del contenedor. -->
+                <a class="btn boton boton-borde w-100" href="./contacto.html" aria-label="Cotizar Producción Audiovisual">Cotizar servicio <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Bootstrap: col: crea una columna; su ancho depende de la fila y del contenido. -->
+          <div class="col">
+            <!-- Bootstrap: card: crea la estructura visual de una tarjeta.
+                 h-100: establece la altura al 100% del contenedor. -->
+            <article class="tarjeta-servicio card h-100 tarjeta-servicio-ampliada">
+              <!-- Bootstrap: card-body: define el cuerpo y espacio interior de la tarjeta.
+                   d-flex: activa Flexbox para organizar los elementos hijos.
+                   flex-column: ordena los elementos flex en una columna.
+                   align-items-start: alinea los hijos al inicio del eje transversal. -->
+              <div class="card-body d-flex flex-column align-items-start">
+                <div class="icono-servicio icono-servicio-dorado" aria-hidden="true">&#128247;</div>
+                <!-- Bootstrap: card-title: aplica el estilo de título de tarjeta. -->
+                <h3 class="card-title">Fotografía Profesional</h3>
+                <!-- Bootstrap: card-text: aplica el estilo de texto de tarjeta. -->
+                <p class="card-text">Sesiones corporativas, fotografía de producto, eventos empresariales y retratos ejecutivos.</p>
+              </div>
+              <!-- Bootstrap: card-footer: define el área inferior de una tarjeta. -->
+              <div class="card-footer">
+                <!-- Bootstrap: btn: aplica la base visual de un botón; el CSS de RACAVI define sus colores.
+                     w-100: establece el ancho al 100% del contenedor. -->
+                <a class="btn boton boton-borde w-100" href="./contacto.html" aria-label="Cotizar Fotografía Profesional">Cotizar servicio <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Bootstrap: col: crea una columna; su ancho depende de la fila y del contenido. -->
+          <div class="col">
+            <!-- Bootstrap: card: crea la estructura visual de una tarjeta.
+                 h-100: establece la altura al 100% del contenedor. -->
+            <article class="tarjeta-servicio card h-100 tarjeta-servicio-ampliada">
+              <!-- Bootstrap: card-body: define el cuerpo y espacio interior de la tarjeta.
+                   d-flex: activa Flexbox para organizar los elementos hijos.
+                   flex-column: ordena los elementos flex en una columna.
+                   align-items-start: alinea los hijos al inicio del eje transversal. -->
+              <div class="card-body d-flex flex-column align-items-start">
+                <div class="icono-servicio icono-servicio-dorado" aria-hidden="true">&#127916;</div>
+                <!-- Bootstrap: card-title: aplica el estilo de título de tarjeta. -->
+                <h3 class="card-title">Edición y Postproducción</h3>
+                <!-- Bootstrap: card-text: aplica el estilo de texto de tarjeta. -->
+                <p class="card-text">Montaje narrativo, corrección de color, diseño sonoro y gráficos en movimiento.</p>
+              </div>
+              <!-- Bootstrap: card-footer: define el área inferior de una tarjeta. -->
+              <div class="card-footer">
+                <!-- Bootstrap: btn: aplica la base visual de un botón; el CSS de RACAVI define sus colores.
+                     w-100: establece el ancho al 100% del contenedor. -->
+                <a class="btn boton boton-borde w-100" href="./contacto.html" aria-label="Cotizar Edición y Postproducción">Cotizar servicio <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Bootstrap: col: crea una columna; su ancho depende de la fila y del contenido. -->
+          <div class="col">
+            <!-- Bootstrap: card: crea la estructura visual de una tarjeta.
+                 h-100: establece la altura al 100% del contenedor. -->
+            <article class="tarjeta-servicio card h-100 tarjeta-servicio-ampliada">
+              <!-- Bootstrap: card-body: define el cuerpo y espacio interior de la tarjeta.
+                   d-flex: activa Flexbox para organizar los elementos hijos.
+                   flex-column: ordena los elementos flex en una columna.
+                   align-items-start: alinea los hijos al inicio del eje transversal. -->
+              <div class="card-body d-flex flex-column align-items-start">
+                <div class="icono-servicio icono-servicio-dorado" aria-hidden="true">&#128241;</div>
+                <!-- Bootstrap: card-title: aplica el estilo de título de tarjeta. -->
+                <h3 class="card-title">Publicidad y Contenido Digital</h3>
+                <!-- Bootstrap: card-text: aplica el estilo de texto de tarjeta. -->
+                <p class="card-text">Piezas publicitarias, reels y contenidos para comunicar y posicionar marcas, proyectos y eventos.</p>
+              </div>
+              <!-- Bootstrap: card-footer: define el área inferior de una tarjeta. -->
+              <div class="card-footer">
+                <!-- Bootstrap: btn: aplica la base visual de un botón; el CSS de RACAVI define sus colores.
+                     w-100: establece el ancho al 100% del contenedor. -->
+                <a class="btn boton boton-borde w-100" href="./contacto.html" aria-label="Cotizar Publicidad y Contenido Digital">Cotizar servicio <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+          <!-- Bootstrap: col: crea una columna; su ancho depende de la fila y del contenido. -->
+          <div class="col">
+            <!-- Bootstrap: card: crea la estructura visual de una tarjeta.
+                 h-100: establece la altura al 100% del contenedor. -->
+            <article class="tarjeta-servicio card h-100 tarjeta-servicio-ampliada">
+              <!-- Bootstrap: card-body: define el cuerpo y espacio interior de la tarjeta.
+                   d-flex: activa Flexbox para organizar los elementos hijos.
+                   flex-column: ordena los elementos flex en una columna.
+                   align-items-start: alinea los hijos al inicio del eje transversal. -->
+              <div class="card-body d-flex flex-column align-items-start">
+                <div class="icono-servicio icono-servicio-dorado" aria-hidden="true">&#128225;</div>
+                <!-- Bootstrap: card-title: aplica el estilo de título de tarjeta. -->
+                <h3 class="card-title">Televisión y Transmisiones en Vivo</h3>
+                <!-- Bootstrap: card-text: aplica el estilo de texto de tarjeta. -->
+                <p class="card-text">Producción de contenidos televisivos y transmisiones en directo de eventos, conciertos y actividades institucionales.</p>
+              </div>
+              <!-- Bootstrap: card-footer: define el área inferior de una tarjeta. -->
+              <div class="card-footer">
+                <!-- Bootstrap: btn: aplica la base visual de un botón; el CSS de RACAVI define sus colores.
+                     w-100: establece el ancho al 100% del contenedor. -->
+                <a class="btn boton boton-borde w-100" href="./contacto.html" aria-label="Cotizar Televisión y Transmisiones en Vivo">Cotizar servicio <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Bootstrap: col: crea una columna; su ancho depende de la fila y del contenido. -->
+          <div class="col">
+            <!-- Bootstrap: card: crea la estructura visual de una tarjeta.
+                 h-100: establece la altura al 100% del contenedor. -->
+            <article class="tarjeta-servicio card h-100 tarjeta-servicio-ampliada">
+              <!-- Bootstrap: card-body: define el cuerpo y espacio interior de la tarjeta.
+                   d-flex: activa Flexbox para organizar los elementos hijos.
+                   flex-column: ordena los elementos flex en una columna.
+                   align-items-start: alinea los hijos al inicio del eje transversal. -->
+              <div class="card-body d-flex flex-column align-items-start">
+                <div class="icono-servicio icono-servicio-dorado" aria-hidden="true">&#127908;</div>
+                <!-- Bootstrap: card-title: aplica el estilo de título de tarjeta. -->
+                <h3 class="card-title">Producción y Logística de Eventos</h3>
+                <!-- Bootstrap: card-text: aplica el estilo de texto de tarjeta. -->
+                <p class="card-text">Organización y ejecución integral de conciertos, festivales y eventos culturales, institucionales y corporativos.</p>
+              </div>
+              <!-- Bootstrap: card-footer: define el área inferior de una tarjeta. -->
+              <div class="card-footer">
+                <!-- Bootstrap: btn: aplica la base visual de un botón; el CSS de RACAVI define sus colores.
+                     w-100: establece el ancho al 100% del contenedor. -->
+                <a class="btn boton boton-borde w-100" href="./contacto.html" aria-label="Cotizar Producción y Logística de Eventos">Cotizar servicio <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Bootstrap: col: crea una columna; su ancho depende de la fila y del contenido. -->
+          <div class="col">
+            <!-- Bootstrap: card: crea la estructura visual de una tarjeta.
+                 h-100: establece la altura al 100% del contenedor. -->
+            <article class="tarjeta-servicio card h-100 tarjeta-servicio-ampliada">
+              <!-- Bootstrap: card-body: define el cuerpo y espacio interior de la tarjeta.
+                   d-flex: activa Flexbox para organizar los elementos hijos.
+                   flex-column: ordena los elementos flex en una columna.
+                   align-items-start: alinea los hijos al inicio del eje transversal. -->
+              <div class="card-body d-flex flex-column align-items-start">
+                <div class="icono-servicio icono-servicio-dorado" aria-hidden="true">&#128266;</div>
+                <!-- Bootstrap: card-title: aplica el estilo de título de tarjeta. -->
+                <h3 class="card-title">Pantallas y Sonido</h3>
+                <!-- Bootstrap: card-text: aplica el estilo de texto de tarjeta. -->
+                <p class="card-text">Montaje de pantallas, sonido y recursos audiovisuales según las necesidades de cada evento.</p>
+              </div>
+              <!-- Bootstrap: card-footer: define el área inferior de una tarjeta. -->
+              <div class="card-footer">
+                <!-- Bootstrap: btn: aplica la base visual de un botón; el CSS de RACAVI define sus colores.
+                     w-100: establece el ancho al 100% del contenedor. -->
+                <a class="btn boton boton-borde w-100" href="./contacto.html" aria-label="Cotizar Pantallas y Sonido">Cotizar servicio <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Bootstrap: col: crea una columna; su ancho depende de la fila y del contenido. -->
+          <div class="col">
+            <!-- Bootstrap: card: crea la estructura visual de una tarjeta.
+                 h-100: establece la altura al 100% del contenedor. -->
+            <article class="tarjeta-servicio card h-100 tarjeta-servicio-ampliada">
+              <!-- Bootstrap: card-body: define el cuerpo y espacio interior de la tarjeta.
+                   d-flex: activa Flexbox para organizar los elementos hijos.
+                   flex-column: ordena los elementos flex en una columna.
+                   align-items-start: alinea los hijos al inicio del eje transversal. -->
+              <div class="card-body d-flex flex-column align-items-start">
+                <div class="icono-servicio icono-servicio-dorado" aria-hidden="true">&#127959;</div>
+                <!-- Bootstrap: card-title: aplica el estilo de título de tarjeta. -->
+                <h3 class="card-title">Escenarios, Estructuras y Stands</h3>
+                <!-- Bootstrap: card-text: aplica el estilo de texto de tarjeta. -->
+                <p class="card-text">Montaje de escenarios, estructuras y stands para el desarrollo profesional de eventos.</p>
+              </div>
+              <!-- Bootstrap: card-footer: define el área inferior de una tarjeta. -->
+              <div class="card-footer">
+                <!-- Bootstrap: btn: aplica la base visual de un botón; el CSS de RACAVI define sus colores.
+                     w-100: establece el ancho al 100% del contenedor. -->
+                <a class="btn boton boton-borde w-100" href="./contacto.html" aria-label="Cotizar Escenarios, Estructuras y Stands">Cotizar servicio <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PIE DE PÁGINA (FOOTER) ================= -->
+  <footer class="pie-pagina">
+    <div class="contenedor contenido-pie">
+      <div class="marca-pie">
+        <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="Logo RACAVI" class="logo-marca">
+        <span>RACAVI Comunicaciones</span>
+      </div>
+      <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

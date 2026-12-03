@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<!-- data-bs-theme="dark": activa el tema oscuro de Bootstrap. -->
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RACAVI Comunicaciones: producción audiovisual, transmisiones en vivo, televisión, organización y logística integral de eventos, conciertos y festivales en Montería, Colombia.">
+  <meta name="theme-color" content="#0A0A0C">
+  <title>RACAVI Comunicaciones | Producción audiovisual y eventos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5.3.6 local: contiene la cuadrícula, utilidades y componentes.
+       Se carga primero para que style.css pueda personalizar su apariencia. -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <!-- Estilos de RACAVI: se cargan después de Bootstrap -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= BARRA DE NAVEGACIÓN SUPERIOR ================= -->
+  <header class="barra-navegacion">
+    <div class="contenedor contenido-navegacion d-flex align-items-center justify-content-between">
+      <a href="./index.html" class="marca">
+        <!-- FOTO 1: LOGO -->
+        <img src="img/logo1.jpeg" alt="Logo RACAVI Comunicaciones" class="logo-marca">
+      </a>
+
+      <nav class="enlaces-menu nav nav-pills flex-nowrap" aria-label="Menú principal">
+        <a class="nav-link" href="./index.html" aria-current="page">Inicio</a>
+        <a class="nav-link" href="./nosotros.html">Nosotros</a>
+        <a class="nav-link" href="./mision-vision.html">Misión y visión</a>
+        <a class="nav-link" href="./fundador.html">Fundador</a>
+        <a class="nav-link" href="./servicios.html">Servicios</a>
+        <a class="nav-link" href="./portafolio.html">Portafolio</a>
+      </nav>
+
+      <!-- Menú móvil nativo: no requiere JavaScript -->
+      <details class="menu-movil">
+        <summary><span>Menú</span><span class="icono-menu" aria-hidden="true"></span></summary>
+        <nav class="enlaces-menu-movil" aria-label="Menú móvil">
+          <a href="./index.html" aria-current="page">Inicio</a>
+          <a href="./nosotros.html">Nosotros</a>
+          <a href="./mision-vision.html">Misión y visión</a>
+          <a href="./fundador.html">Fundador</a>
+          <a href="./servicios.html">Servicios</a>
+          <a href="./portafolio.html">Portafolio</a>
+        </nav>
+      </details>
+
+      <a href="./contacto.html" class="boton btn boton-dorado boton-pequeno" aria-label="Cotizar proyecto"><span class="texto-cotizar">Cotizar</span><span class="texto-cotizar-extra"> proyecto</span></a>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <!-- ================= SECCIÓN 1: PORTADA (HERO) ================= -->
+    <section id="inicio" class="portada" aria-label="Portada de RACAVI Comunicaciones">
+      <div class="oscurecer-portada" aria-hidden="true"></div>
+
+      <div class="contenedor cuadricula-portada">
+        <div class="texto-portada">
+          <span class="etiqueta-dorada">Producción audiovisual y eventos</span>
+          <h1>Transformamos ideas en experiencias que dejan huella</h1>
+          <p>Creamos contenidos audiovisuales y producimos eventos culturales, institucionales, corporativos y de entretenimiento. Integramos creatividad, tecnología y logística para conectar con las comunidades y hacer realidad cada proyecto.</p>
+          
+          <div class="botones-portada">
+            <a href="./portafolio.html" class="boton btn boton-dorado">Ver portafolio</a>
+            <a href="./servicios.html" class="boton btn boton-borde">Conocer los servicios</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. SERVICIOS DESTACADOS ================= -->
+    <section class="seccion inicio-servicios fondo-imagen" aria-labelledby="titulo-servicios-inicio">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <span class="etiqueta-dorada">Lo que hacemos</span>
+          <h2 id="titulo-servicios-inicio">Soluciones que conectan con tu público</h2>
+          <p class="descripcion-seccion">De la creación de contenidos a la ejecución integral de eventos.</p>
+        </div>
+
+        <div class="inicio-cuadricula-servicios row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <article class="tarjeta-servicio inicio-servicio card h-100 tarjeta-sin-foto">
+              <div class="card-body d-flex flex-column align-items-start">
+                <svg class="inicio-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg>
+                <h3>Producción audiovisual</h3>
+                <p>Videos, fotografía, publicidad y contenidos que cuentan historias.</p>
+                <a class="inicio-enlace" href="./servicios.html#servicios">Explorar servicios <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="tarjeta-servicio inicio-servicio card h-100 tarjeta-sin-foto">
+              <div class="card-body d-flex flex-column align-items-start">
+                <svg class="inicio-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg>
+                <h3>Producción de eventos</h3>
+                <p>Logística y organización de conciertos, festivales y encuentros corporativos.</p>
+                <a class="inicio-enlace" href="./servicios.html#servicios">Explorar servicios <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="tarjeta-servicio inicio-servicio card h-100 tarjeta-sin-foto">
+              <div class="card-body d-flex flex-column align-items-start">
+                <svg class="inicio-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v4M7 21h10M5 7h14"/></svg>
+                <h3>Soluciones técnicas</h3>
+                <p>Pantallas, sonido, escenarios y transmisiones al servicio de cada producción.</p>
+                <a class="inicio-enlace" href="./servicios.html#servicios">Explorar servicios <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="inicio-accion">
+          <a class="boton btn boton-borde" href="./servicios.html">Ver todos los servicios <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. PROYECTOS DESTACADOS ================= -->
+    <section class="seccion inicio-proyectos fondo-imagen2" aria-labelledby="titulo-proyectos-inicio">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <span class="etiqueta-dorada">Nuestro trabajo</span>
+          <h2 id="titulo-proyectos-inicio">Experiencias en acción</h2>
+          <p class="descripcion-seccion">Una mirada a la producción audiovisual y al trabajo técnico detrás de cada evento.</p>
+        </div>
+
+        <div class="inicio-cuadricula-proyectos">
+          <!-- Tarjeta en 2 columnas: video vertical 9:16 a la izquierda y texto a la derecha -->
+           
+          <article class="inicio-proyecto card">
+            <div class="inicio-proyecto-imagen ratio">
+              <video class="inicio-video"
+                     src="videos/video_inicial.mp4"
+                     controls
+                     playsinline
+                     preload="auto"
+                     aria-label="Video destacado de RACAVI Comunicaciones">
+                Tu navegador no admite la reproducción de videos.
+              </video>
+            </div>
+
+            <div class="inicio-proyecto-texto">
+              <span class="etiqueta-dorada">Producción audiovisual y eventos</span>
+              <h3>Conoce nuestro trabajo</h3>
+              <p>Descubre más proyectos, transmisiones y montajes técnicos de RACAVI Comunicaciones en nuestro portafolio.</p>
+              <a class="boton btn boton-dorado" href="./portafolio.html">Explorar el portafolio <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. CONOCE RACAVI ================= -->
+    <section class="seccion seccion-identidad inicio-identidad" aria-labelledby="titulo-identidad-inicio">
+      <div class="contenedor inicio-cuadricula-identidad">
+        <div class="inicio-identidad-texto">
+          <span class="etiqueta-dorada">Conoce RACAVI</span>
+          <h2 id="titulo-identidad-inicio">De contar historias a crear grandes experiencias</h2>
+          <p>Somos una empresa de comunicación, producción audiovisual y organización integral de eventos. Acompañamos a nuestros clientes desde la idea inicial hasta la ejecución de cada proyecto.</p>
+          <a class="boton btn boton-borde" href="./nosotros.html">Conoce nuestra historia <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div class="inicio-accesos">
+          <a class="inicio-acceso" href="./mision-vision.html"><span><strong>Misión y visión</strong><small>Nuestro propósito y valores</small></span><span aria-hidden="true">&rarr;</span></a>
+          <a class="inicio-acceso" href="./fundador.html"><span><strong>Dirección y liderazgo</strong><small>Conoce al fundador</small></span><span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. INVITACIÓN A CONTACTAR ================= -->
+    <section class="seccion inicio-contacto" aria-labelledby="titulo-contacto-inicio">
+      <div class="contenedor inicio-cierre">
+        <div>
+          <span class="etiqueta-dorada">Hablemos de tu idea</span>
+          <h2 id="titulo-contacto-inicio">Hagamos realidad tu próximo proyecto</h2>
+          <p>Cuéntanos qué quieres crear y exploremos las soluciones para tu producción o evento.</p>
+        </div>
+        <a class="boton btn boton-dorado" href="./contacto.html">Cotizar proyecto <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PIE DE PÁGINA (FOOTER) ================= -->
+  <footer class="pie-pagina">
+    <div class="contenedor contenido-pie">
+      <div class="marca-pie">
+        <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="Logo RACAVI" class="logo-marca">
+        <span>RACAVI Comunicaciones</span>
+      </div>
+      <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

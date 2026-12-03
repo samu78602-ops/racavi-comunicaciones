@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<!-- data-bs-theme="dark": activa el tema oscuro de Bootstrap. -->
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RACAVI Comunicaciones: producción audiovisual, transmisiones en vivo, televisión, organización y logística integral de eventos, conciertos y festivales en Montería, Colombia.">
+  <meta name="theme-color" content="#0A0A0C">
+  <title>Portafolio | RACAVI Comunicaciones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5.3.6 local: contiene la cuadrícula, utilidades y componentes.
+       Se carga primero para que style.css pueda personalizar su apariencia. -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <!-- Estilos de RACAVI: se cargan después de Bootstrap -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= BARRA DE NAVEGACIÓN SUPERIOR ================= -->
+  <header class="barra-navegacion">
+    <!-- Bootstrap: d-flex: activa Flexbox para organizar los elementos hijos.
+         align-items-center: centra los hijos en el eje transversal.
+         justify-content-between: separa los hijos dejando espacio entre ellos. -->
+    <div class="contenedor contenido-navegacion d-flex align-items-center justify-content-between">
+      <a href="./index.html" class="marca">
+        <!-- FOTO 1: LOGO -->
+        <img src="img/logo1.jpeg" alt="Logo RACAVI Comunicaciones" class="logo-marca">
+      </a>
+
+      <!-- Bootstrap: nav: aplica la estructura de navegación de Bootstrap.
+           nav-pills: da estilo de pestañas redondeadas a la navegación.
+           flex-nowrap: impide que los elementos flex salten de línea. -->
+      <nav class="enlaces-menu nav nav-pills flex-nowrap" aria-label="Menú principal">
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./index.html">Inicio</a>
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./nosotros.html">Nosotros</a>
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./mision-vision.html">Misión y visión</a>
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./fundador.html">Fundador</a>
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./servicios.html">Servicios</a>
+        <!-- Bootstrap: nav-link: aplica el estilo base de los enlaces de navegación. -->
+        <a class="nav-link" href="./portafolio.html" aria-current="page">Portafolio</a>
+      </nav>
+
+      <!-- Menú móvil nativo: no requiere JavaScript -->
+      <details class="menu-movil">
+        <summary><span>Menú</span><span class="icono-menu" aria-hidden="true"></span></summary>
+        <nav class="enlaces-menu-movil" aria-label="Menú móvil">
+          <a href="./index.html">Inicio</a>
+          <a href="./nosotros.html">Nosotros</a>
+          <a href="./mision-vision.html">Misión y visión</a>
+          <a href="./fundador.html">Fundador</a>
+          <a href="./servicios.html">Servicios</a>
+          <a href="./portafolio.html" aria-current="page">Portafolio</a>
+        </nav>
+      </details>
+
+      <!-- Bootstrap: btn: aplica la base visual de un botón; el CSS de RACAVI define sus colores. -->
+      <a href="./contacto.html" class="boton btn boton-dorado boton-pequeno" aria-label="Cotizar proyecto"><span class="texto-cotizar">Cotizar</span><span class="texto-cotizar-extra"> proyecto</span></a>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <!-- Ruta de navegación: componente breadcrumb de Bootstrap -->
+    <div class="ruta-pagina">
+      <nav class="contenedor" aria-label="Ruta de navegación">
+        <!-- Bootstrap: breadcrumb: crea una ruta de navegación con separadores.
+             mb-0: elimina el margen inferior.
+             py-3: aplica 1 rem de relleno arriba y abajo. -->
+        <ol class="breadcrumb mb-0 py-3">
+          <!-- Bootstrap: breadcrumb-item: representa un nivel de la ruta de navegación. -->
+          <li class="breadcrumb-item"><a href="./index.html">Inicio</a></li>
+          <!-- Bootstrap: breadcrumb-item: representa un nivel de la ruta de navegación.
+               active: identifica el elemento actual (junto con aria-current). -->
+          <li class="breadcrumb-item active" aria-current="page">Portafolio</li>
+        </ol>
+      </nav>
+    </div>
+    <!-- ================= SECCIÓN 7: PORTAFOLIO ================= -->
+    <section id="portafolio" class="seccion fondo-imagen2" aria-labelledby="titulo-portafolio">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <span class="etiqueta-dorada">Portafolio</span>
+          <h1 id="titulo-portafolio">Historias y experiencias en acción</h1>
+          <p class="descripcion-seccion">Explora nuestro trabajo: producción audiovisual, experiencias en vivo y el equipo técnico detrás de cada proyecto.</p>
+        </div>
+
+        <div class="cuadricula-portafolio">
+          <!-- VIDEO 1: cambia solo el atributo src por el enlace directo del video. -->
+          <!-- Bootstrap: card: crea la estructura visual de una tarjeta. -->
+          <article class="tarjeta-proyecto card formato-vertical">
+            <!-- Bootstrap: ratio: crea un marco que conserva una proporción de aspecto.
+                 ratio-16x9: establece una proporción horizontal 16:9; en el portafolio el CSS propio la cambia a 9:16. -->
+            <div class="miniatura-proyecto ratio ratio-16x9">
+              <video class="reproductor-video" controls playsinline preload="auto" aria-label="Conciertos y festivales"
+                src="videos/conciertos.mp4#t=0.001">
+                Tu navegador no admite la reproducción de videos.
+              </video>
+            </div>
+            <div class="cuerpo-proyecto">
+              <span class="etiqueta-dorada categoria-portafolio">Entretenimiento en vivo</span>
+              <h3>Conciertos y festivales</h3>
+              <p>Producción y logística para experiencias musicales y culturales, integrando recursos técnicos y audiovisuales al servicio de cada evento.</p>
+              <a href="./contacto.html" class="enlace-proyecto">Cotizar un evento <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- VIDEO 2: cambia solo el atributo src por el enlace directo del video. -->
+          <!-- Bootstrap: card: crea la estructura visual de una tarjeta. -->
+          <article class="tarjeta-proyecto card formato-vertical">
+            <!-- Bootstrap: ratio: crea un marco que conserva una proporción de aspecto.
+                 ratio-16x9: establece una proporción horizontal 16:9; en el portafolio el CSS propio la cambia a 9:16. -->
+            <div class="miniatura-proyecto ratio ratio-16x9">
+              <video class="reproductor-video" controls playsinline preload="auto" aria-label="Cobertura audiovisual de un evento corporativo"
+                src="videos/integrales.mp4#t=0.001">
+                Tu navegador no admite la reproducción de videos.
+              </video>
+            </div>
+            <div class="cuerpo-proyecto">
+              <span class="etiqueta-dorada categoria-portafolio">Producción corporativa</span>
+              <h3>Cobertura audiovisual de eventos</h3>
+              <p>Registro de un encuentro corporativo con cámaras, pantallas y equipos de control audiovisual para comunicar cada momento con claridad y precisión.</p>
+              <a href="./contacto.html" class="enlace-proyecto">Cotizar una producción <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- VIDEO 3: cambia solo el atributo src por el enlace directo del video. -->
+          <!-- Bootstrap: card: crea la estructura visual de una tarjeta. -->
+          <article class="tarjeta-proyecto card formato-vertical">
+            <!-- Bootstrap: ratio: crea un marco que conserva una proporción de aspecto.
+                 ratio-16x9: establece una proporción horizontal 16:9; en el portafolio el CSS propio la cambia a 9:16. -->
+            <div class="miniatura-proyecto ratio ratio-16x9">
+              <video class="reproductor-video" controls playsinline preload="auto" aria-label="Producción audiovisual en exteriores"
+                src="videos/montaje.mp4#t=0.001">
+                Tu navegador no admite la reproducción de videos.
+              </video>
+            </div>
+            <div class="cuerpo-proyecto">
+              <span class="etiqueta-dorada categoria-portafolio">Operación y montaje técnico</span>
+              <h3>Producción audiovisual en exteriores</h3>
+              <p>Preparación de cámaras, instalación de equipos y coordinación del personal técnico en locación para llevar cada producción del concepto a la realidad.</p>
+              <a href="./contacto.html" class="enlace-proyecto">Consultar soluciones técnicas <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+        <!-- OPCIONAL: para YouTube, reemplaza un bloque video completo por un iframe
+             con class="reproductor-video", src="https://www.youtube.com/embed/ID_DEL_VIDEO",
+             title="Nombre del proyecto", loading="lazy" y allowfullscreen. -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PIE DE PÁGINA (FOOTER) ================= -->
+  <footer class="pie-pagina">
+    <div class="contenedor contenido-pie">
+      <div class="marca-pie">
+        <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="Logo RACAVI" class="logo-marca">
+        <span>RACAVI Comunicaciones</span>
+      </div>
+      <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
