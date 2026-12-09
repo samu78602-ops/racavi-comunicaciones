@@ -688,11 +688,13 @@ main[id] {
 }
 
 .imagen-fundador {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 6px;
-  display: block;
+    width: 100%;
+    height: auto;
+    object-position: center top;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 14px;
 }
 
 
@@ -1941,4 +1943,914 @@ h3 {
   border-color: rgba(217, 165, 54, .45);
   background: rgba(217, 165, 54, .10);
   color: var(--dorado-claro);
+}
+/* ================= 22. ACTUALIZACIÓN VISUAL Y EXPERIENCIA MÓVIL ================= */
+/* Se conserva Bootstrap y la identidad original. Estas reglas afinan los componentes. */
+:root {
+  --fondo-principal: #0A0A0C;
+  --fondo-secundario: #14161A;
+  --redondeado: 16px;
+  --altura-nav: 82px;
+  --borde-suave: rgba(180, 184, 192, .19);
+}
+
+.contenedor {
+  width: min(91%, 1200px);
+}
+
+body {
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.barra-navegacion {
+  background: rgba(10, 10, 12, .96);
+  border-bottom-color: rgba(217, 165, 54, .22);
+}
+
+.contenido-navegacion {
+  width: min(95%, 1440px);
+  gap: 1rem;
+}
+
+.barra-navegacion .logo-marca {
+  width: 165px;
+  height: 55px;
+  border-radius: 0;
+}
+
+.enlaces-menu {
+  gap: .2rem;
+  padding: .32rem;
+  background: rgba(255, 255, 255, .025);
+}
+
+.enlaces-menu a {
+  font-size: .86rem;
+  padding: .7rem clamp(.6rem, .8vw, 1rem);
+}
+
+.boton {
+  min-height: 48px;
+  border-radius: 10px;
+  font-weight: 700;
+  gap: .55rem;
+}
+
+.boton-dorado {
+  background: linear-gradient(135deg, var(--dorado-claro), var(--dorado));
+  box-shadow: 0 5px 20px rgba(217, 165, 54, .12);
+}
+
+.boton-borde {
+  border-color: rgba(240, 206, 110, .45);
+  background: rgba(10, 10, 12, .35);
+}
+
+/* Portada cinematográfica con mayor jerarquía y espacio para la foto existente. */
+.portada {
+  min-height: clamp(560px, 77svh, 820px);
+  padding: clamp(4rem, 8vw, 7.5rem) 0;
+  background-position: 60% center;
+}
+
+.oscurecer-portada {
+  background: linear-gradient(90deg, rgba(10, 10, 12, .96), rgba(10, 10, 12, .78) 43%, rgba(10, 10, 12, .22) 82%), linear-gradient(0deg, rgba(10, 10, 12, .75), transparent 35%);
+}
+
+.cuadricula-portada {
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, .5fr);
+  align-items: end;
+  gap: 2rem;
+}
+
+.texto-portada h1 {
+  font-size: clamp(2.75rem, 4.8vw, 4.6rem);
+  font-weight: 800;
+  line-height: 1.07;
+  max-width: 850px;
+  letter-spacing: -.045em;
+  text-wrap: initial;
+}
+
+.acento-portada {
+  color: var(--dorado-claro);
+}
+
+.texto-portada p {
+  max-width: 570px;
+  color: #E4E5E8;
+  font-size: clamp(1rem, 1.3vw, 1.14rem);
+  line-height: 1.75;
+}
+
+.etiqueta-dorada {
+  letter-spacing: .12em;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.portada-sello {
+  justify-self: end;
+  display: grid;
+  gap: .1rem;
+  padding: 1.2rem 1.5rem;
+  border: 1px solid rgba(240, 206, 110, .36);
+  border-radius: 16px;
+  background: rgba(10, 10, 12, .76);
+  backdrop-filter: blur(10px);
+  min-width: 168px;
+}
+
+.portada-sello strong {
+  color: var(--dorado-claro);
+  font-family: var(--fuente-titulos);
+  font-size: 2.4rem;
+  line-height: 1.2;
+}
+
+.portada-sello span {
+  color: var(--plateado);
+  font-size: .82rem;
+}
+
+/* Franja de información breve, con datos de la empresa ya presentes en el sitio. */
+.franja-confianza {
+  display: block;
+}
+.franja-cuadricula {
+  display: grid;
+}
+.franja-cuadricula > div {
+  min-width: 0;
+}
+.franja-confianza {
+  padding: 1.5rem 0;
+  background: #111216;
+  border-block: 1px solid rgba(217, 165, 54, .23);
+}
+.franja-cuadricula {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.franja-cuadricula > div {
+  padding: .45rem 1rem;
+  text-align: center;
+  display: grid;
+  gap: .1rem;
+}
+.franja-cuadricula > div + div {
+  border-left: 1px solid var(--borde-suave);
+}
+.franja-cuadricula strong {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado-claro);
+  font-size: clamp(1.2rem, 2.8vw, 1.8rem);
+}
+.franja-cuadricula span {
+  color: var(--plateado);
+  font-size: .88rem;
+}
+
+/* Espaciado y jerarquía coherentes en páginas interiores. */
+.seccion {
+  padding: clamp(3.5rem, 6vw, 6rem) 0;
+}
+
+.encabezado-seccion {
+  max-width: 760px;
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.encabezado-seccion :is(h1, h2),
+.contenido-nosotros h1,
+.contenido-fundador h1,
+.datos-contacto h1 {
+  font-size: clamp(2rem, 3.5vw, 3.2rem);
+  line-height: 1.15;
+}
+
+.descripcion-seccion {
+  font-size: 1.03rem;
+  line-height: 1.75;
+}
+
+.ruta-pagina {
+  background: #101115;
+}
+
+.ruta-pagina .breadcrumb {
+  padding-block: .9rem !important;
+}
+
+.fondo-imagen {
+  background-image: linear-gradient(125deg, rgba(10, 10, 12, .93), rgba(10, 10, 12, .70)), url('img/fondo1.jpeg');
+}
+
+.fondo-imagen2 {
+  background-image: linear-gradient(125deg, rgba(10, 10, 12, .92), rgba(10, 10, 12, .72)), url('img/fondo2.jpeg');
+}
+
+.seccion-identidad {
+  background-image: linear-gradient(120deg, rgba(10, 10, 12, .75), rgba(10, 10, 12, .47)), url('img/fondo3.png');
+}
+
+/* Tarjetas uniformes con iconos lineales en lugar de emojis de colores. */
+.tarjeta-servicio,
+.tarjeta-identidad,
+.tarjeta-proyecto,
+.inicio-proyecto {
+  border-radius: 18px;
+  background: linear-gradient(155deg, #1A1C21, #101114 75%);
+  border-color: rgba(180, 184, 192, .18);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .22);
+}
+
+.tarjeta-identidad {
+  border-top: 3px solid var(--dorado);
+}
+
+.inicio-servicio .card-body,
+.tarjeta-servicio-ampliada .card-body {
+  padding: clamp(1.4rem, 2vw, 1.85rem);
+}
+
+.icono-servicio-dorado,
+.inicio-icono {
+  color: var(--dorado-claro);
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: rgba(217, 165, 54, .09);
+  margin-bottom: 1.3rem;
+}
+
+.icono-servicio-dorado svg {
+  width: 27px;
+  height: 27px;
+}
+
+.tarjeta-servicio h3 {
+  font-size: 1.18rem;
+  line-height: 1.35;
+}
+
+.tarjeta-servicio p {
+  font-size: .95rem;
+  line-height: 1.7;
+}
+
+.tarjeta-servicio-ampliada .card-footer {
+  background: transparent;
+  border-top: 1px solid var(--borde-suave);
+  padding: 1rem 1.3rem 1.3rem;
+}
+
+.tarjeta-servicio-ampliada .boton {
+  min-height: 46px;
+  font-size: .9rem;
+}
+
+/* Contenidos audiovisuales: el archivo conserva su formato vertical. */
+.inicio-cuadricula-proyectos {
+  max-width: 920px;
+}
+
+.inicio-proyecto {
+  grid-template-columns: 300px minmax(0, 1fr);
+}
+
+.inicio-proyecto-texto {
+  padding: clamp(1.6rem, 4vw, 3.3rem);
+}
+
+.inicio-proyecto-texto h3 {
+  font-size: clamp(1.65rem, 3vw, 2.5rem);
+}
+
+.inicio-video {
+  object-fit: contain;
+}
+
+.cuerpo-proyecto {
+  padding: 1.5rem;
+}
+
+.cuerpo-proyecto h3 {
+  font-size: 1.25rem;
+}
+
+.inicio-identidad-texto {
+  border-radius: 0 18px 18px 0;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  background: rgba(10, 10, 12, .88);
+}
+
+.inicio-acceso {
+  border-radius: 14px;
+  min-height: 84px;
+}
+
+.inicio-cierre {
+  border-radius: 22px;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  background: radial-gradient(ellipse at top right, rgba(217, 165, 54, .11), transparent 62%), #14161A;
+}
+
+.insignia-historia {
+  display: inline-flex;
+  padding: .45rem .8rem;
+  margin: 0 0 1.25rem;
+  border-radius: 30px;
+  border: 1px solid rgba(217, 165, 54, .35);
+  color: var(--dorado-claro);
+  font-size: .85rem;
+  font-weight: 600;
+}
+
+.marco-video-nosotros {
+  max-width: 340px;
+  border-width: 1px;
+  border-radius: 18px;
+}
+
+.bloque-evolucion {
+  padding: 1.5rem;
+  border-radius: 0 14px 14px 0;
+}
+
+.tarjeta-dato {
+  border-radius: 12px;
+  padding: 1rem .65rem;
+}
+
+.tarjeta-foto-fundador {
+  aspect-ratio: auto;
+  padding: .65rem;
+  border-radius: 20px;
+  background: linear-gradient(150deg, #242329, #14161A);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, .35);
+}
+
+.imagen-fundador {
+  aspect-ratio: 4 / 4.3;
+  height: auto;
+  object-position: center 35%;
+  border-radius: 14px;
+}
+
+.firma-fundador {
+  display: grid;
+  gap: .2rem;
+  padding: 1rem .6rem .7rem;
+}
+
+.firma-fundador strong {
+  font-family: var(--fuente-titulos);
+  font-size: 1rem;
+}
+
+.firma-fundador span {
+  color: var(--dorado-claro);
+  font-size: .85rem;
+}
+
+.cita-fundador {
+  padding: 1.4rem 1.5rem;
+  font-size: 1.05rem;
+  background: #1A1C21;
+  border-radius: 0 12px 12px 0;
+}
+
+/* Contacto: mejor contraste, área táctil y separación de los campos. */
+.formulario-contacto {
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  border-radius: 20px;
+  border-color: rgba(217, 165, 54, .26);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, .28);
+}
+
+.campo-formulario :is(input, select, textarea) {
+  min-height: 50px;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+.campo-formulario label {
+  color: var(--texto-blanco);
+  font-weight: 600;
+}
+
+.formulario-contacto > .boton {
+  min-height: 52px;
+}
+
+.acordeon-racavi .accordion-item {
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: .65rem;
+  border: 1px solid var(--borde-suave);
+}
+
+.acordeon-racavi .accordion-button {
+  min-height: 54px;
+}
+
+/* Pie de página con navegación y reloj. */
+.pie-pagina {
+  padding: 3.2rem 0 1.2rem;
+  background: #101115;
+  border-top-color: rgba(217, 165, 54, .3);
+}
+
+.pie-profesional {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr 1fr;
+  gap: 2rem;
+}
+
+.pie-identidad .marca-pie {
+  align-items: center;
+  min-height: 44px;
+  font-size: 1rem;
+}
+
+.pie-identidad .logo-marca {
+  width: 42px;
+  height: 42px;
+}
+
+.pie-identidad p {
+  color: var(--plateado);
+  margin: .8rem 0;
+  max-width: 320px;
+  font-size: .92rem;
+}
+
+.pie-ubicacion {
+  color: var(--dorado-claro);
+  font-size: .85rem;
+}
+
+.pie-enlaces {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .35rem;
+}
+
+.pie-enlaces h2 {
+  font-size: 1rem;
+  margin-bottom: .5rem;
+}
+
+.pie-enlaces a {
+  color: var(--plateado);
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  font-size: .88rem;
+  transition: color .25s ease;
+}
+
+.pie-enlaces a:is(:hover, :focus-visible) {
+  color: var(--dorado-claro);
+}
+
+.reloj-pie {
+  display: grid;
+  gap: .2rem;
+  margin-top: .8rem;
+  font-size: .8rem;
+  color: var(--plateado);
+}
+
+#fecha-hora {
+  color: var(--dorado-claro);
+  font-variant-numeric: tabular-nums;
+  min-height: 2.8em;
+}
+
+.pie-inferior {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-top: 1px solid var(--borde-suave);
+  padding-top: 1rem;
+}
+
+.pie-inferior p {
+  margin: 0;
+  font-size: .8rem;
+}
+
+.volver-arriba {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  color: var(--dorado-claro);
+  min-height: 44px;
+  font-size: .85rem;
+}
+
+/* Tablet: menú nativo de HTML con enlaces amplios y accesibles. */
+@media (max-width: 1200px) {
+  .contenido-navegacion {
+    gap: .75rem;
+  }
+  .menu-movil summary {
+    min-height: 48px;
+    border-radius: 12px;
+  }
+  .enlaces-menu-movil {
+    padding: .7rem;
+    border-radius: 18px;
+    background: #17191D;
+  }
+  .enlaces-menu-movil a {
+    min-height: 50px;
+    padding: .85rem 1rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .cuadricula-portada {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .portada-sello {
+    display: none;
+  }
+  .texto-portada h1 {
+    max-width: 680px;
+  }
+  .pie-profesional {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pie-identidad {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .inicio-proyecto {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 420px;
+  }
+  .inicio-proyecto-imagen {
+    max-width: 100%;
+    border-right: 0;
+  }
+  .inicio-proyecto-texto {
+    padding: 1.5rem;
+  }
+  .tarjeta-foto-fundador {
+    max-width: 410px;
+  }
+}
+
+/* Celular: se adapta la composición, no solo se reduce la escala de escritorio. */
+@media (max-width: 600px) {
+  :root {
+    --altura-nav: 72px;
+  }
+  .contenedor {
+    width: 91%;
+  }
+  .contenido-navegacion {
+    width: 94%;
+    gap: .4rem;
+  }
+  .barra-navegacion .logo-marca {
+    width: clamp(92px, 29vw, 140px);
+    height: 44px;
+  }
+  .menu-movil summary {
+    padding: .55rem .65rem;
+    min-height: 44px;
+    font-size: .8rem;
+    gap: .4rem;
+  }
+  .barra-navegacion .boton-dorado {
+    padding: .55rem .7rem;
+    min-height: 44px;
+    font-size: .8rem;
+    border-radius: 10px;
+  }
+  .texto-cotizar-extra {
+    display: none;
+  }
+  .enlaces-menu-movil {
+    left: 3%;
+    right: 3%;
+    top: calc(100% + 7px);
+    max-height: 70svh;
+  }
+  .enlaces-menu-movil a {
+    font-size: 1rem;
+    min-height: 50px;
+  }
+  .portada {
+    min-height: 0;
+    padding: 9rem 0 2.5rem;
+    background-position: 66% top;
+  }
+  .oscurecer-portada {
+    background: linear-gradient(180deg, rgba(10, 10, 12, .12) 0%, rgba(10, 10, 12, .65) 22%, rgba(10, 10, 12, .94) 53%, #0A0A0C 100%);
+  }
+  .texto-portada h1 {
+    font-size: clamp(2rem, 8.5vw, 3.15rem);
+    line-height: 1.1;
+    margin-bottom: 1rem;
+  }
+  .texto-portada p {
+    font-size: .98rem;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+  .botones-portada {
+    gap: .7rem;
+  }
+  .botones-portada .boton {
+    min-height: 50px;
+  }
+  .franja-confianza {
+    padding: .85rem 0;
+  }
+  .franja-cuadricula > div {
+    padding: .5rem .22rem;
+  }
+  .franja-cuadricula strong {
+    font-size: clamp(.9rem, 4.5vw, 1.4rem);
+  }
+  .franja-cuadricula span {
+    font-size: .7rem;
+    line-height: 1.4;
+  }
+  .seccion {
+    padding: 2.8rem 0;
+  }
+  .encabezado-seccion {
+    margin-bottom: 1.65rem;
+    text-align: left;
+  }
+  .encabezado-seccion :is(h1, h2),
+  .contenido-nosotros h1,
+  .contenido-fundador h1,
+  .datos-contacto h1 {
+    font-size: clamp(1.8rem, 7vw, 2.4rem);
+    line-height: 1.2;
+  }
+  .descripcion-seccion {
+    font-size: .95rem;
+  }
+  .seccion p {
+    line-height: 1.7;
+  }
+  .inicio-cuadricula-servicios,
+  .cuadricula-servicios {
+    --bs-gutter-x: 1rem;
+    --bs-gutter-y: 1rem;
+  }
+  .tarjeta-servicio h3 {
+    font-size: 1.16rem;
+  }
+  .tarjeta-servicio p {
+    font-size: .95rem;
+  }
+  .tarjeta-servicio-ampliada .card-footer {
+    padding: .8rem 1.25rem 1.25rem;
+  }
+  .inicio-servicio .card-body,
+  .tarjeta-servicio-ampliada .card-body {
+    padding: 1.35rem;
+  }
+  .tarjeta-servicio-ampliada .boton {
+    min-height: 48px;
+  }
+  .marco-video-nosotros {
+    max-width: 310px;
+  }
+  .bloque-evolucion {
+    padding: 1.15rem;
+  }
+  .tarjeta-foto-fundador {
+    max-width: 330px;
+  }
+  .inicio-cierre {
+    padding: 1.5rem;
+  }
+  .formulario-contacto {
+    padding: 1.2rem;
+  }
+  .campo-formulario :is(input, select, textarea) {
+    font-size: 16px;
+    min-height: 50px;
+  }
+  .pie-pagina {
+    padding: 2.5rem 0 1rem;
+  }
+  .pie-profesional {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.6rem;
+  }
+  .pie-enlaces a {
+    min-height: 44px;
+  }
+  .pie-inferior {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .25rem;
+  }
+}
+
+/* ================= 23. AJUSTES FINALES DE RACAVI ================= */
+
+/* Eliminar el recuadro "Desde 2013" de la portada */
+.portada-sello {
+    display: none;
+}
+
+/* Eliminar la navegación adicional del pie de página */
+.pie-profesional > nav.pie-enlaces {
+    display: none;
+}
+
+/* Eliminar el título de contacto y sus enlaces */
+.pie-profesional > .pie-enlaces > h2,
+.pie-profesional > .pie-enlaces > a {
+    display: none;
+}
+
+/* Conservar el reloj sin el apartado de contacto */
+.pie-profesional > div.pie-enlaces {
+    display: contents;
+}
+
+/* ================= PIE DE PÁGINA SIMPLIFICADO ================= */
+
+.pie-pagina {
+    padding: 3.2rem 0 1.2rem;
+    background: #101115;
+    border-top-color: rgba(217, 165, 54, .3);
+}
+
+/* Distribución del pie de página en dos columnas */
+.pie-profesional {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 2rem;
+}
+
+.pie-identidad {
+    grid-column: auto;
+}
+
+/* Identidad empresarial */
+.pie-identidad .marca-pie {
+    align-items: center;
+    min-height: 44px;
+    font-size: 1rem;
+}
+
+.pie-identidad .logo-marca {
+    width: 42px;
+    height: 42px;
+}
+
+.pie-identidad p {
+    color: var(--plateado);
+    margin: .8rem 0;
+    max-width: 320px;
+    font-size: .92rem;
+}
+
+.pie-ubicacion {
+    color: var(--dorado-claro);
+    font-size: .85rem;
+}
+
+/* Fecha y hora en tiempo real */
+.reloj-pie {
+    display: grid;
+    gap: .2rem;
+    margin-top: 0;
+    align-self: center;
+    justify-self: end;
+    text-align: right;
+    font-size: .8rem;
+    color: var(--plateado);
+}
+
+#fecha-hora {
+    color: var(--dorado-claro);
+    font-variant-numeric: tabular-nums;
+    min-height: 2.8em;
+}
+
+/* Derechos de autor y enlace para volver arriba */
+.pie-inferior {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    border-top: 1px solid var(--borde-suave);
+    padding-top: 1rem;
+}
+
+.pie-inferior p {
+    margin: 0;
+    font-size: .8rem;
+}
+
+.volver-arriba {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    color: var(--dorado-claro);
+    min-height: 44px;
+    font-size: .85rem;
+}
+
+/* ================= ADAPTACIÓN PARA TABLETS ================= */
+
+@media (max-width: 900px) {
+
+    .pie-profesional {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* ================= ADAPTACIÓN PARA CELULARES ================= */
+
+@media (max-width: 600px) {
+
+    .pie-pagina {
+        padding: 2.5rem 0 1rem;
+    }
+
+    .pie-profesional {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.6rem;
+    }
+
+    .pie-identidad {
+        width: 100%;
+    }
+
+    .reloj-pie {
+        justify-self: start;
+        text-align: left;
+    }
+
+    .pie-inferior {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .25rem;
+    }
+
+}
+
+/* ================= RESTAURAR FOTO DEL FUNDADOR ================= */
+
+.tarjeta-foto-fundador {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: auto;
+    padding: .7rem;
+    overflow: hidden;
+}
+
+.imagen-fundador {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 14px;
+}
+
+/* Adaptación para tablets */
+@media (max-width: 1050px) {
+    .tarjeta-foto-fundador {
+        max-width: 440px;
+        justify-self: center;
+    }
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+    .tarjeta-foto-fundador {
+        max-width: 300px;
+        margin: 0 auto;
+    }
 }

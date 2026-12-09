@@ -15,8 +15,9 @@
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <!-- Estilos de RACAVI: se cargan después de Bootstrap -->
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
 </head>
-<body>
+<body class="pagina-index">
   <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
   <!-- ================= BARRA DE NAVEGACIÓN SUPERIOR ================= -->
@@ -61,7 +62,7 @@
       <div class="contenedor cuadricula-portada">
         <div class="texto-portada">
           <span class="etiqueta-dorada">Producción audiovisual y eventos</span>
-          <h1>Transformamos ideas en experiencias que dejan huella</h1>
+          <h1>Transformamos ideas en <span class="acento-portada">experiencias que dejan huella</span></h1>
           <p>Creamos contenidos audiovisuales y producimos eventos culturales, institucionales, corporativos y de entretenimiento. Integramos creatividad, tecnología y logística para conectar con las comunidades y hacer realidad cada proyecto.</p>
           
           <div class="botones-portada">
@@ -69,6 +70,15 @@
             <a href="./servicios.html" class="boton btn boton-borde">Conocer los servicios</a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Franja de datos reales de la empresa; no usa cifras de clientes inventadas. -->
+    <section class="franja-confianza" aria-label="RACAVI en cifras">
+      <div class="contenedor franja-cuadricula">
+        <div><strong>2013</strong><span>Año de fundación</span></div>
+        <div><strong>8</strong><span>Servicios especializados</span></div>
+        <div><strong>Montería</strong><span>Colombia</span></div>
       </div>
     </section>
 
@@ -140,8 +150,8 @@
                      src="videos/video_inicial.mp4"
                      controls
                      playsinline
-                     preload="auto"
-                     aria-label="Video destacado de RACAVI Comunicaciones">
+                     preload="none"
+                     aria-label="Video destacado de RACAVI Comunicaciones" poster="img/miniaturas/video_inicial.jpg">
                 Tu navegador no admite la reproducción de videos.
               </video>
             </div>
@@ -187,15 +197,29 @@
   </main>
 
   <!-- ================= PIE DE PÁGINA (FOOTER) ================= -->
+    <!-- Pie de página: identidad de RACAVI y reloj de Colombia. -->
   <footer class="pie-pagina">
-    <div class="contenedor contenido-pie">
-      <div class="marca-pie">
-        <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="Logo RACAVI" class="logo-marca">
-        <span>RACAVI Comunicaciones</span>
+    <div class="contenedor pie-profesional">
+      <div class="pie-identidad">
+        <a class="marca-pie" href="./index.html">
+          <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="" class="logo-marca">
+          <span>RACAVI Comunicaciones</span>
+        </a>
+        <p>Producción audiovisual y organización integral de eventos.</p>
+        <span class="pie-ubicacion">Montería, Colombia · Desde 2013</span>
       </div>
-      <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+      <div class="reloj-pie">
+        <span>Fecha y hora en Colombia</span>
+        <time id="fecha-hora">Cargando fecha y hora…</time>
+      </div>
+      <div class="pie-inferior">
+        <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+        <a href="#contenido" class="volver-arriba">Volver arriba <span aria-hidden="true">↑</span></a>
+      </div>
     </div>
   </footer>
 
+  <!-- Reloj del pie de página, independiente del formulario. -->
+  <script src="reloj.js" defer></script>
 </body>
 </html>

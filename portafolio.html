@@ -15,8 +15,9 @@
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <!-- Estilos de RACAVI: se cargan después de Bootstrap -->
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
 </head>
-<body>
+<body class="pagina-portafolio">
   <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
   <!-- ================= BARRA DE NAVEGACIÓN SUPERIOR ================= -->
@@ -98,8 +99,8 @@
             <!-- Bootstrap: ratio: crea un marco que conserva una proporción de aspecto.
                  ratio-16x9: establece una proporción horizontal 16:9; en el portafolio el CSS propio la cambia a 9:16. -->
             <div class="miniatura-proyecto ratio ratio-16x9">
-              <video class="reproductor-video" controls playsinline preload="auto" aria-label="Conciertos y festivales"
-                src="videos/conciertos.mp4#t=0.001">
+              <video class="reproductor-video" controls playsinline preload="none" aria-label="Conciertos y festivales"
+                src="videos/conciertos.mp4#t=0.001" poster="img/miniaturas/conciertos.jpg">
                 Tu navegador no admite la reproducción de videos.
               </video>
             </div>
@@ -117,8 +118,8 @@
             <!-- Bootstrap: ratio: crea un marco que conserva una proporción de aspecto.
                  ratio-16x9: establece una proporción horizontal 16:9; en el portafolio el CSS propio la cambia a 9:16. -->
             <div class="miniatura-proyecto ratio ratio-16x9">
-              <video class="reproductor-video" controls playsinline preload="auto" aria-label="Cobertura audiovisual de un evento corporativo"
-                src="videos/integrales.mp4#t=0.001">
+              <video class="reproductor-video" controls playsinline preload="none" aria-label="Cobertura audiovisual de un evento corporativo"
+                src="videos/integrales.mp4#t=0.001" poster="img/miniaturas/integrales.jpg">
                 Tu navegador no admite la reproducción de videos.
               </video>
             </div>
@@ -136,8 +137,8 @@
             <!-- Bootstrap: ratio: crea un marco que conserva una proporción de aspecto.
                  ratio-16x9: establece una proporción horizontal 16:9; en el portafolio el CSS propio la cambia a 9:16. -->
             <div class="miniatura-proyecto ratio ratio-16x9">
-              <video class="reproductor-video" controls playsinline preload="auto" aria-label="Producción audiovisual en exteriores"
-                src="videos/montaje.mp4#t=0.001">
+              <video class="reproductor-video" controls playsinline preload="none" aria-label="Producción audiovisual en exteriores"
+                src="videos/montaje.mp4#t=0.001" poster="img/miniaturas/montaje.jpg">
                 Tu navegador no admite la reproducción de videos.
               </video>
             </div>
@@ -157,15 +158,29 @@
   </main>
 
   <!-- ================= PIE DE PÁGINA (FOOTER) ================= -->
+    <!-- Pie de página: identidad de RACAVI y reloj de Colombia. -->
   <footer class="pie-pagina">
-    <div class="contenedor contenido-pie">
-      <div class="marca-pie">
-        <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="Logo RACAVI" class="logo-marca">
-        <span>RACAVI Comunicaciones</span>
+    <div class="contenedor pie-profesional">
+      <div class="pie-identidad">
+        <a class="marca-pie" href="./index.html">
+          <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="" class="logo-marca">
+          <span>RACAVI Comunicaciones</span>
+        </a>
+        <p>Producción audiovisual y organización integral de eventos.</p>
+        <span class="pie-ubicacion">Montería, Colombia · Desde 2013</span>
       </div>
-      <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+      <div class="reloj-pie">
+        <span>Fecha y hora en Colombia</span>
+        <time id="fecha-hora">Cargando fecha y hora…</time>
+      </div>
+      <div class="pie-inferior">
+        <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+        <a href="#contenido" class="volver-arriba">Volver arriba <span aria-hidden="true">↑</span></a>
+      </div>
     </div>
   </footer>
 
+  <!-- Reloj del pie de página, independiente del formulario. -->
+  <script src="reloj.js" defer></script>
 </body>
 </html>

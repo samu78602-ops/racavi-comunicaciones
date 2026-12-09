@@ -15,8 +15,9 @@
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <!-- Estilos de RACAVI: se cargan después de Bootstrap -->
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
 </head>
-<body>
+<body class="pagina-contacto">
   <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
   <!-- ================= BARRA DE NAVEGACIÓN SUPERIOR ================= -->
@@ -192,17 +193,31 @@
   </main>
 
   <!-- ================= PIE DE PÁGINA (FOOTER) ================= -->
+    <!-- Pie de página: identidad de RACAVI y reloj de Colombia. -->
   <footer class="pie-pagina">
-    <div class="contenedor contenido-pie">
-      <div class="marca-pie">
-        <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="Logo RACAVI" class="logo-marca">
-        <span>RACAVI Comunicaciones</span>
+    <div class="contenedor pie-profesional">
+      <div class="pie-identidad">
+        <a class="marca-pie" href="./index.html">
+          <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="" class="logo-marca">
+          <span>RACAVI Comunicaciones</span>
+        </a>
+        <p>Producción audiovisual y organización integral de eventos.</p>
+        <span class="pie-ubicacion">Montería, Colombia · Desde 2013</span>
       </div>
-      <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+      <div class="reloj-pie">
+        <span>Fecha y hora en Colombia</span>
+        <time id="fecha-hora">Cargando fecha y hora…</time>
+      </div>
+      <div class="pie-inferior">
+        <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+        <a href="#contenido" class="volver-arriba">Volver arriba <span aria-hidden="true">↑</span></a>
+      </div>
     </div>
   </footer>
 
   <!-- JavaScript propio: se utiliza para preparar el envío del formulario a WhatsApp. -->
   <script src="formulario.js" defer></script>
+  <!-- Reloj del pie de página, independiente del formulario. -->
+  <script src="reloj.js" defer></script>
 </body>
 </html>

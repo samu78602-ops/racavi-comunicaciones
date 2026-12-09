@@ -15,8 +15,9 @@
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <!-- Estilos de RACAVI: se cargan después de Bootstrap -->
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
 </head>
-<body>
+<body class="pagina-nosotros">
   <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
   <!-- ================= BARRA DE NAVEGACIÓN SUPERIOR ================= -->
@@ -90,9 +91,9 @@
           <video class="video-nosotros"
             controls
             playsinline
-            preload="auto"
+            preload="none"
             aria-label="Video del equipo de RACAVI"
-            src="videos/equipo.mp4#t=0.001">
+            src="videos/equipo.mp4#t=0.001" poster="img/miniaturas/equipo.jpg">
 
             Tu navegador no admite la reproducción de videos.
         </video>
@@ -101,6 +102,7 @@
         <div class="contenido-nosotros">
           <span class="etiqueta-dorada">Sobre Nosotros</span>
           <h1>Nuestra historia</h1>
+          <span class="insignia-historia">Desde 2013 · Montería</span>
           <p>Desde 2013, en RACAVI Comunicaciones nos dedicamos a la comunicación y la producción audiovisual. Somos una empresa de Montería, Colombia, que trabaja de la mano de sus clientes para llevar a cabo proyectos audiovisuales y eventos, cuidando cada detalle desde la planeación hasta la entrega final.</p>
           <div class="bloque-evolucion">
             <span class="etiqueta-dorada">Nuestra evolución</span>
@@ -129,15 +131,29 @@
   </main>
 
   <!-- ================= PIE DE PÁGINA (FOOTER) ================= -->
+    <!-- Pie de página: identidad de RACAVI y reloj de Colombia. -->
   <footer class="pie-pagina">
-    <div class="contenedor contenido-pie">
-      <div class="marca-pie">
-        <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="Logo RACAVI" class="logo-marca">
-        <span>RACAVI Comunicaciones</span>
+    <div class="contenedor pie-profesional">
+      <div class="pie-identidad">
+        <a class="marca-pie" href="./index.html">
+          <img loading="lazy" decoding="async" src="img/logo.jpeg" alt="" class="logo-marca">
+          <span>RACAVI Comunicaciones</span>
+        </a>
+        <p>Producción audiovisual y organización integral de eventos.</p>
+        <span class="pie-ubicacion">Montería, Colombia · Desde 2013</span>
       </div>
-      <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+      <div class="reloj-pie">
+        <span>Fecha y hora en Colombia</span>
+        <time id="fecha-hora">Cargando fecha y hora…</time>
+      </div>
+      <div class="pie-inferior">
+        <p class="derechos-autor">&copy; 2013 RACAVI Comunicaciones. Todos los derechos reservados.</p>
+        <a href="#contenido" class="volver-arriba">Volver arriba <span aria-hidden="true">↑</span></a>
+      </div>
     </div>
   </footer>
 
+  <!-- Reloj del pie de página, independiente del formulario. -->
+  <script src="reloj.js" defer></script>
 </body>
 </html>
